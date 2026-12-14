@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美梦幻果冻_天美梦幻果冻口感口味_天美梦幻果冻轻盈零食</title>
+<meta name="description" content="天美梦幻果冻品牌官网，专注轻盈果冻零食，呈现天美梦幻果冻的口感风味、原料故事、口味系列与生活方式灵感，陪你享受清甜自在的每一天。">
+<meta name="keywords" content="天美梦幻果冻,果冻零食,轻盈果冻,天美梦幻果冻口味">
+<link rel="canonical" href="https://www.tianmeimengguodong.example/">
+<meta property="og:title" content="天美梦幻果冻_天美梦幻果冻口感口味_天美梦幻果冻轻盈零食">
+<meta property="og:description" content="天美梦幻果冻品牌官网，轻盈果冻零食的口感风味、原料故事与生活方式灵感。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#3d5ce0;
+  --main-dark:#26389a;
+  --accent:#ff7a9c;
+  --accent-soft:#ffe3ea;
+  --mint:#3fc2a8;
+  --ink:#1c2340;
+  --ink-soft:#4a5273;
+  --bg:#f5f7ff;
+  --bg-2:#eef2ff;
+  --line:#dfe4f6;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 30px rgba(38,56,154,.12);
+  --shadow-sm:0 6px 16px rgba(38,56,154,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6rem}
+h3{font-size:1.12rem}
+p{color:var(--ink-soft)}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--main);background:var(--bg-2);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+  font-weight:600;
+}
+.section-head{max-width:720px;margin-bottom:2.4rem}
+.section-head p{margin-top:.6rem}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--main-dark);display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd0dd,#ff7a9c 55%,#3d5ce0);
+  box-shadow:0 0 0 4px rgba(255,122,156,.16);
+  flex:none;
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem}
+.nav-links a{
+  font-size:.95rem;font-weight:500;color:var(--ink-soft);
+  padding:.35rem 0;position:relative;transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--main);border-radius:2px;transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--main)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--main);color:#fff!important;padding:.5rem 1.15rem!important;
+  border-radius:999px;font-weight:600;font-size:.9rem;
+  transition:background .2s,transform .2s;
+}
+.nav-cta::after{display:none}
+.nav-cta:hover{background:var(--main-dark);transform:translateY(-1px)}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  width:44px;height:44px;border-radius:12px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--main-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 0 1rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .3s ease,opacity .25s ease;
+  }
+  .nav-links.open{max-height:420px;opacity:1;pointer-events:auto}
+  .nav-links a{padding:.8rem 6%;border-bottom:1px solid var(--bg-2)}
+  .nav-links a::after{display:none}
+  .nav-cta{margin:.7rem 6% 0;text-align:center}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,#ffd9e4 0%,rgba(255,217,228,0) 60%),
+    radial-gradient(700px 400px at 5% 110%,#d8f2ec 0%,rgba(216,242,236,0) 62%),
+    linear-gradient(160deg,#f5f7ff,#eef2ff 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2rem,5vw,4rem);align-items:center;
+  padding:clamp(48px,8vw,96px) 0;
+}
+.hero h1{color:var(--ink);margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--main);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;
+  background:var(--accent-soft);border-radius:6px;z-index:-1;
+}
+.hero-lead{font-size:1.05rem;max-width:36rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(61,92,224,.28)}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);color:var(--main);transform:translateY(-2px)}
+.hero-facts{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.hero-facts div strong{display:block;font-size:1.5rem;color:var(--main-dark);line-height:1.2}
+.hero-facts div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:28px;box-shadow:var(--shadow);
+  border:6px solid var(--white);
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;
+  background:var(--white);border-radius:16px;padding:.75rem 1.05rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.65rem;
+  font-size:.85rem;font-weight:600;color:var(--main-dark);
+}
+.hero-badge .pulse{
+  width:10px;height:10px;border-radius:50%;background:var(--mint);
+  box-shadow:0 0 0 0 rgba(63,194,168,.6);animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(63,194,168,.55)}
+  70%{box-shadow:0 0 0 12px rgba(63,194,168,0)}
+  100%{box-shadow:0 0 0 0 rgba(63,194,168,0)}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:auto;right:10px;bottom:-16px}
+}
+
+/* ===== 通用卡片网格 ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-auto{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d4ff;
+}
+.card .icon{
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:var(--bg-2);color:var(--main);font-weight:800;font-size:1.15rem;margin-bottom:1rem;
+}
+.card h3{margin-bottom:.5rem;color:var(--ink)}
+.card p{font-size:.95rem}
+
+/* ===== 风味系列 ===== */
+.flavor-section{background:var(--white)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  padding:.48rem 1.1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;font-weight:500;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 16px rgba(61,92,224,.25)}
+.flavor-card{
+  overflow:hidden;padding:0;display:flex;flex-direction:column;
+}
+.flavor-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.flavor-body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.flavor-body h3{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.45rem}
+.tag{
+  font-size:.72rem;font-weight:600;background:var(--accent-soft);color:#c4365c;
+  padding:.2rem .6rem;border-radius:999px;white-space:nowrap;
+}
+.flavor-body p{font-size:.92rem;flex:1}
+.flavor-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line);
+  font-size:.85rem;color:var(--ink-soft);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;
+  padding:.4rem .9rem;cursor:pointer;font-size:.85rem;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:#c4365c}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c4365c;font-weight:600}
+.like-btn .heart{transition:transform .2s}
+.like-btn.liked .heart{transform:scale(1.2)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:var(--bg);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== 搜索 + 图片故事 ===== */
+.story-section{background:linear-gradient(180deg,var(--bg),var(--bg-2))}
+.search-row{
+  display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center;
+}
+.search-box{
+  flex:1 1 280px;display:flex;align-items:center;gap:.6rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.6rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--main);box-shadow:0 0 0 4px rgba(61,92,224,.12)}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;
+  font-family:inherit;color:var(--ink);
+}
+.search-count{font-size:.85rem;color:var(--ink-soft);white-space:nowrap}
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.story-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.story-text p{margin-bottom:1rem}
+.story-text ul{margin:1rem 0 0;display:grid;gap:.6rem}
+.story-text li{
+  position:relative;padding-left:1.5rem;font-size:.95rem;color:var(--ink-soft);
+}
+.story-text li::before{
+  content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;
+  background:var(--mint);
+}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}.story-img{order:-1}}
+
+/* ===== 数据带 ===== */
+.stats-band{
+  background:linear-gradient(120deg,var(--main-dark),var(--main) 55%,#5670f0);
+  color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;
+  box-shadow:0 20px 44px rgba(38,56,154,.28);
+}
+.stats-band div{text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.15;color:#fff}
+.stats-band span{font-size:.88rem;color:#d6ddff}
+@media (max-width:760px){.stats-band{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== FAQ ===== */
+.faq-section{background:var(--white)}
+.faq-list{display:grid;gap:.9rem;max-width:820px}
+.faq-item{
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#c9d4ff;box-shadow:var(--shadow-sm);background:var(--white)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:none;padding:1.05rem 1.3rem;cursor:pointer;text-align:left;
+  font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q .sign{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg-2);
+  color:var(--main);display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:1rem;transition:transform .25s,background .2s;
+}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--main);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.94rem}
+
+/* ===== 加入/订阅区 ===== */
+.join-section{padding-bottom:clamp(56px,8vw,100px)}
+.join-card{
+  background:linear-gradient(135deg,#ffffff,#f2f5ff);
+  border:1px solid var(--line);border-radius:26px;
+  padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.join-card h2{margin-bottom:.7rem}
+.join-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.mini-note{font-size:.82rem;color:var(--ink-soft);margin-top:.9rem}
+@media (max-width:760px){.join-card{grid-template-columns:1fr}}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#1b2244;color:#c3cbe8;padding:clamp(2.6rem,6vw,4rem) 0 2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b3d8}
+.site-footer ul{display:grid;gap:.55rem}
+.site-footer a{transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-logo{
+  color:#fff;font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:.5rem;
+  margin-bottom:.8rem;
+}
+.footer-logo .dot{
+  width:22px;height:22px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd0dd,#ff7a9c 55%,#3d5ce0);
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.4rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;
+  font-size:.82rem;color:#8f9ac6;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ===== 浮动控件 ===== */
+.float-stack{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(16px,4vw,30px);
+  display:flex;flex-direction:column;gap:.6rem;z-index:60;
+}
+.fbtn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:var(--white);color:var(--main-dark);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;font-size:1rem;
+  box-shadow:var(--shadow-sm);transition:.2s;font-family:inherit;
+}
+.fbtn:hover{background:var(--main);color:#fff;border-color:var(--main);transform:translateY(-2px)}
+#backTop{opacity:0;pointer-events:none;transition:.25s}
+#backTop.show{opacity:1;pointer-events:auto}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1b2244;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,52,.5);backdrop-filter:blur(3px);
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:130;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--white);border-radius:20px;padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(15,20,45,.3);transform:translateY(12px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.94rem;margin-bottom:1.2rem}
+.modal .close{
+  margin-top:.4rem;width:100%;background:var(--bg-2);border:none;border-radius:999px;
+  padding:.7rem;font-weight:600;color:var(--main-dark);cursor:pointer;font-family:inherit;
+}
+.modal .close:hover{background:#dfe5ff}
+
+:focus-visible{outline:3px solid rgba(61,92,224,.45);outline-offset:2px}
+.skip{
+  position:absolute;left:-999px;top:0;background:var(--main);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:200;
+}
+.skip:focus{left:0}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="天美梦幻果冻首页"><span class="dot" aria-hidden="true"></span>天美梦幻果冻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#brand">品牌故事</a>
+      <a href="#flavors">风味系列</a>
+      <a href="#story">轻甜日常</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join" class="nav-cta">加入果冻社群</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻盈零食 · 清甜陪伴</span>
+        <h1>天美梦幻果冻，把<em>轻盈清甜</em>装进每一天</h1>
+        <p class="hero-lead">天美梦幻果冻专注做一颗有层次的果冻零食：入口柔滑、果香清爽、甜度克制。我们围绕天美梦幻果冻的口感、口味与日常场景持续打磨，让午后、通勤与相聚的片刻都多一点自在的甜。</p>
+        <div class="hero-actions">
+          <a href="#flavors" class="btn btn-primary">探索风味系列</a>
+          <a href="#brand" class="btn btn-ghost">了解品牌故事</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>6 大</strong><span>风味方向</span></div>
+          <div><strong>0 负担</strong><span>轻甜配方思路</span></div>
+          <div><strong>28 天</strong><span>风味研发记录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80" alt="天美梦幻果冻搭配新鲜水果的轻盈零食场景" loading="eager" width="900" height="700">
+        <div class="hero-badge"><span class="pulse" aria-hidden="true"></span>今日果冻灵感已更新</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>一颗天美梦幻果冻，是怎么被认真做出来的</h2>
+        <p>天美梦幻果冻从原料选择到口感测试，都围绕“清甜而不腻、柔滑而有弹性”展开。我们相信零食不必喧闹，恰到好处的果香与轻盈质地，才是长久陪伴的关键。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>原料优先，果香自然</h3>
+          <p>天美梦幻果冻以果汁风味与果肉颗粒为核心，坚持在配方中保留清爽的果香层次，让每一口都能尝到清晰的风味走向，而不是单一甜味。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>口感打磨，弹而不韧</h3>
+          <p>研发团队对天美梦幻果冻进行多轮质地测试，从凝胶配比到冷却曲线逐项调整，只为让果冻在唇齿间轻巧化开，留下柔滑而不黏腻的余味。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>轻甜思路，日常友好</h3>
+          <p>天美梦幻果冻在甜度设计上更偏向克制与耐吃，适合搭配茶饮、酸奶与水果，成为工作间隙与休闲时刻都能轻松享用的一份轻盈零食。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>场景思维，随手即享</h3>
+          <p>从独立小杯到分享装，天美梦幻果冻的包装设计围绕携带便利与分享体验展开，放进通勤包、办公桌抽屉或野餐篮都恰到好处。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>风味共创，听见反馈</h3>
+          <p>每一季新品方向都会参考果冻社群的试吃反馈，天美梦幻果冻把“喜欢什么口味”这件事交回给日常消费者，让风味迭代更贴近真实期待。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>稳定品质，安心食用</h3>
+          <p>天美梦幻果冻在生产环节执行标准化流程与批次留样管理，从封杯到运输保持品质稳定，让每一次打开都能得到一致的清甜体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section flavor-section" id="flavors">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">风味系列</span>
+        <h2>天美梦幻果冻的六种风味表达</h2>
+        <p>不同的果香带来不同的心情。选择你偏爱的天美梦幻果冻风味，也可以在下方按口感标签快速筛选，找到更适合自己的那一杯。</p>
+      </div>
+      <div class="filters" id="flavorFilters" role="group" aria-label="风味标签筛选">
+        <button class="chip active" data-filter="all">全部风味</button>
+        <button class="chip" data-filter="清爽">清爽果香</button>
+        <button class="chip" data-filter="浓郁">浓郁果味</button>
+        <button class="chip" data-filter="柔滑">柔滑口感</button>
+        <button class="chip" data-filter="果肉">含果肉</button>
+      </div>
+      <div class="grid grid-3" id="flavorGrid">
+        <article class="card flavor-card" data-tags="清爽 柔滑">
+          <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=80" alt="白桃风味天美梦幻果冻与蜜桃切片" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>白桃轻语 <span class="tag">清爽</span></h3>
+            <p>白桃风味清新明亮，入口带着柔和的水润感，天美梦幻果冻的弹性恰到好处，适合午后搭配一杯无糖茶。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★☆</span>
+              <button class="like-btn" type="button" data-count="128"><span class="heart" aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 果肉">
+          <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=700&q=80" alt="草莓果肉风味天美梦幻果冻与新鲜草莓" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>莓果漫游 <span class="tag">含果肉</span></h3>
+            <p>草莓与树莓风味交织，细小果肉颗粒带来轻微咀嚼感，天美梦幻果冻在酸甜之间保持了清爽的平衡。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★★</span>
+              <button class="like-btn" type="button" data-count="206"><span class="heart" aria-hidden="true">♡</span><span class="num">206</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card flavor-card" data-tags="清爽 柔滑">
+          <img src="https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?auto=format&fit=crop&w=700&q=80" alt="青提风味天美梦幻果冻与青提果串" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>青提微风 <span class="tag">清爽</span></h3>
+            <p>青提风味干净通透，甜度收得克制，天美梦幻果冻在舌尖化开时留下淡淡果香，适合搭配气泡水。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★☆</span>
+              <button class="like-btn" type="button" data-count="173"><span class="heart" aria-hidden="true">♡</span><span class="num">173</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 柔滑">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=80" alt="芒果风味天美梦幻果冻与芒果果肉块" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>芒果落日 <span class="tag">浓郁</span></h3>
+            <p>芒果香气饱满舒展，天美梦幻果冻的柔滑质地让果味更显绵长，冰镇后风味更集中，是分享装里的人气口味。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★★</span>
+              <button class="like-btn" type="button" data-count="241"><span class="heart" aria-hidden="true">♡</span><span class="num">241</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card flavor-card" data-tags="清爽 果肉">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=700&q=80" alt="柑橘果粒天美梦幻果冻与柑橘切面" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>柑橘晴日 <span class="tag">含果肉</span></h3>
+            <p>柑橘风味明亮活泼，果肉颗粒带来轻快口感，天美梦幻果冻用恰到好处的酸度把整颗果冻提亮起来。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★☆</span>
+              <button class="like-btn" type="button" data-count="158"><span class="heart" aria-hidden="true">♡</span><span class="num">158</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 柔滑">
+          <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=700&q=80" alt="葡萄风味天美梦幻果冻与深色葡萄果实" width="700" height="525" loading="lazy">
+          <div class="flavor-body">
+            <h3>紫葡萄夜 <span class="tag">浓郁</span></h3>
+            <p>葡萄风味醇厚圆润，尾韵带着轻柔果香，天美梦幻果冻的柔滑弹性让整体口感更显细腻，适合慢慢品尝。</p>
+            <div class="flavor-meta">
+              <span>甜度 ★★★</span>
+              <button class="like-btn" type="button" data-count="189"><span class="heart" aria-hidden="true">♡</span><span class="num">189</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story-section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">轻甜日常</span>
+        <h2>把天美梦幻果冻放进你的日常节奏</h2>
+        <p>一颗果冻可以很轻，也可以很有存在感。下面这些与天美梦幻果冻有关的日常片段与知识，或许能给你一点灵感。</p>
+      </div>
+      <div class="search-row">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="storySearch" placeholder="搜索果冻灵感，如 搭配、冰镇、分享…" aria-label="搜索果冻灵感内容">
+        </div>
+        <span class="search-count" id="searchCount">共 6 条灵感</span>
+      </div>
+      <div class="story-grid">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80" alt="天美梦幻果冻与酸奶水果组成的下午茶搭配" width="900" height="620" loading="lazy">
+        </div>
+        <div class="story-text">
+          <p>很多人第一次接触天美梦幻果冻，是在工作日下午三点左右——那是一个需要一点甜、又不想太有负担的时刻。我们把这类场景称为“轻甜窗口”。</p>
+          <p>天美梦幻果冻适合与无糖茶、气泡水、酸奶搭配：果冻本身提供清甜与柔滑口感，饮品带来清爽与层次，两者组合不会让味觉过载。</p>
+          <ul id="storyList">
+            <li data-keywords="冰镇 口感">冰镇后食用，天美梦幻果冻的风味会更集中，适合夏日晚间。</li>
+            <li data-keywords="搭配 酸奶">与无糖酸奶分层摆放，天美梦幻果冻能带来自然的甜味支撑。</li>
+            <li data-keywords="分享 聚会">分享装适合小型聚会，天美梦幻果冻是餐后清口的轻松选择。</li>
+            <li data-keywords="通勤 携带">独立小杯方便携带，通勤包里放一颗天美梦幻果冻随时补给。</li>
+            <li data-keywords="茶饮 搭配">搭配乌龙茶或茉莉花茶，天美梦幻果冻的果香会更清晰舒展。</li>
+            <li data-keywords="水果 混合">与新鲜水果一起装盘，天美梦幻果冻能补足口感层次。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">风味数据</span>
+        <h2 id="statsTitle">天美梦幻果冻的风味探索记录</h2>
+        <p>这些数字来自品牌的风味研发与社群试吃积累，记录着我们与一颗果冻相处的过程。</p>
+      </div>
+      <div class="stats-band">
+        <div><strong>36 次</strong><span>年度口感测试</span></div>
+        <div><strong>6 款</strong><span>在售风味方向</span></div>
+        <div><strong>9,400+</strong><span>社群试吃反馈</span></div>
+        <div><strong>4.8 / 5</strong><span>风味满意度参考</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2 id="newsTitle">最近关于天美梦幻果冻的三件小事</h2>
+        <p>风味更新、场景灵感与社群活动，都会在这里同步给关心天美梦幻果冻的你。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>春季风味投票开启</h3>
+          <p>天美梦幻果冻启动新一季风味共创，清爽路线的青提与柑橘率先进入候选名单，社群成员可参与投票并留下品尝建议。</p>
+        </article>
+        <article class="card">
+          <h3>轻甜搭配手册更新</h3>
+          <p>围绕茶饮、酸奶与水果的搭配方式，天美梦幻果冻整理了一份日常搭配手册，帮助大家在不同场景找到合适的甜度节奏。</p>
+        </article>
+        <article class="card">
+          <h3>分享装包装优化完成</h3>
+          <p>天美梦幻果冻对分享装结构进行调整，兼顾携带稳定与开启便利，让聚会与办公场景的分食体验更从容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于天美梦幻果冻，你可能想了解</h2>
+        <p>点击问题即可展开查看。若还有疑问，欢迎通过页面右下角的反馈入口告诉我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天美梦幻果冻适合什么时间食用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美梦幻果冻口感轻盈，适合午后、通勤间隙或餐后作为清口零食。冰镇后风味更集中，也更适合天气偏热的时候享用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天美梦幻果冻的甜度是怎么设计的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>品牌在风味测试中持续调整甜度与果香的平衡，天美梦幻果冻整体更偏向克制耐吃的方向，适合与无糖茶、气泡水或酸奶搭配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">含果肉的风味与柔滑款有什么不同？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>含果肉风味更强调轻微咀嚼感与果香颗粒，柔滑款则突出细腻化口的质地。两者都属于天美梦幻果冻的风味表达，可以按心情选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保存天美梦幻果冻更合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议放置于阴凉干燥处，开封后尽快食用。若喜欢更清爽的口感，可在食用前短时间冷藏，天美梦幻果冻的风味会更集中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样参与天美梦幻果冻的风味共创？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>加入果冻社群后即可收到试吃与投票通知，你的口味偏好会作为天美梦幻果冻后续风味研发的重要参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section join-section" id="join">
+    <div class="wrap">
+      <div class="join-card">
+        <div>
+          <span class="eyebrow">果冻社群</span>
+          <h2>和天美梦幻果冻一起，把清甜分享出去</h2>
+          <p>加入社群，第一时间获取天美梦幻果冻的新风味试吃、搭配灵感与线下分享活动信息，也可以把你的口味建议直接告诉研发团队。</p>
+          <div class="join-actions">
+            <button class="btn btn-primary" type="button" id="joinBtn">立即加入社群</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+            <button class="btn btn-ghost" type="button" id="copyBtn">复制链接</button>
+          </div>
+          <p class="mini-note">我们尊重你的隐私，仅用于社群通知与风味调研。</p>
+        </div>
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=760&q=80" alt="天美梦幻果冻社群分享场景中的果冻与水果" width="760" height="520" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="dot" aria-hidden="true"></span>天美梦幻果冻</div>
+        <p>天美梦幻果冻专注轻盈果冻零食，以清甜、柔滑、克制的风味，陪伴每一个日常片刻。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#flavors">风味系列</a></li>
+          <li><a href="#story">轻甜日常</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>风味关键词</h3>
+        <ul>
+          <li><a href="#flavors">清爽果香</a></li>
+          <li><a href="#flavors">含果肉口感</a></li>
+          <li><a href="#flavors">柔滑质地</a></li>
+          <li><a href="#join">风味共创</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>社群合作：hello@tianmeimengguodong.example</li>
+          <li>媒体联络：press@tianmeimengguodong.example</li>
+          <li>服务时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美梦幻果冻 品牌官网 · 保留所有权利</span>
+      <span>页面内容围绕天美梦幻果冻的口感、风味与日常场景整理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <button class="fbtn" id="reportBtn" type="button" aria-label="反馈问题" title="反馈问题">!</button>
+  <button class="fbtn" id="backTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">加入天美梦幻果冻社群</h3>
+    <p id="modalText">把你的口味偏好告诉我们，下一款天美梦幻果冻或许就来自你的灵感。社群会定期发送试吃与风味投票通知。</p>
+    <button class="close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"天美梦幻果冻",
+  "description":"天美梦幻果冻是专注轻盈果冻零食的品牌，围绕清甜口感、果香风味与日常场景持续打磨产品。",
+  "url":"https://www.tianmeimengguodong.example/",
+  "slogan":"把轻盈清甜装进每一天",
+  "foundingDate":"2026",
+  "areaServed":"CN",
+  "knowsAbout":["天美梦幻果冻","果冻零食","轻盈果冻","风味研发"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美梦幻果冻品牌官网",
+  "url":"https://www.tianmeimengguodong.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianmeimengguodong.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#flavorFilters .chip');
+  var cards = document.querySelectorAll('#flavorGrid .flavor-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var show = (f === 'all') || tags.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      var old = document.getElementById('filterEmpty');
+      if(old) old.remove();
+      if(visible === 0){
+        var tip = document.createElement('div');
+        tip.className = 'empty-tip';
+        tip.id = 'filterEmpty';
+        tip.textContent = '这一标签下暂时没有风味，换个标签看看吧。';
+        document.getElementById('flavorGrid').appendChild(tip);
+      }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      numEl.textContent = n;
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已为这款天美梦幻果冻点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 故事搜索过滤 */
+  var searchInput = document.getElementById('storySearch');
+  var storyLis = document.querySelectorAll('#storyList li');
+  var searchCount = document.getElementById('searchCount');
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    storyLis.forEach(function(li){
+      var text = (li.textContent + ' ' + (li.getAttribute('data-keywords')||'')).toLowerCase();
+      var show = !kw || text.indexOf(kw) !== -1;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchCount.textContent = kw ? ('匹配 ' + visible + ' 条灵感') : ('共 ' + storyLis.length + ' 条灵感');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('加入天美梦幻果冻社群', '把你的口味偏好告诉我们，下一款天美梦幻果冻或许就来自你的灵感。社群会定期发送试吃与风味投票通知。');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈已记录', '感谢你对天美梦幻果冻页面的关注，我们已收到这次反馈，并会持续优化内容与体验。');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，欢迎分享天美梦幻果冻'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '天美梦幻果冻，把轻盈清甜装进每一天。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      toast('可复制页面链接，分享给同样喜欢天美梦幻果冻的朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
